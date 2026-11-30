@@ -75,8 +75,8 @@
 #easzlab/kubeasz-sys-pkg:1.0.2_debian_11
 #adminer:latest
 #adminer:5.1.0
-#postgres:latest
-#postgres:17.4
+postgres:latest
+postgres:19.0
 #grafana/alloy:latest
 #grafana/alloy:v1.17.0
 #jaegertracing/jaeger:latest
@@ -154,5 +154,5 @@
 #influxdata/influxdb3-ui:1.9.0
 #emqx/emqtt-bench:latest
 #emqx/emqtt-bench:0.6
-apache/shardingsphere-proxy:latest
-apache/shardingsphere-proxy:5.5.3
+#apache/shardingsphere-proxy:latest
+#apache/shardingsphere-proxy:5.5.3
